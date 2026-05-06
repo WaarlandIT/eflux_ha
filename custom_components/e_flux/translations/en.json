@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to E-Flux",
+        "description": "Enter your E-Flux API key. You can find it in your E-Flux Enterprise dashboard under Settings → API Access.",
+        "data": {
+          "api_key": "API Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid API key – please check it and try again.",
+      "cannot_connect": "Could not connect to the E-Flux API. Check your internet connection.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This E-Flux account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "E-Flux Options",
+        "data": {
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "account_name": { "name": "Organisation Name" },
+      "total_locations": { "name": "Total Charge Locations" },
+      "total_charge_points": { "name": "Total Charge Points" },
+      "charge_points_available": { "name": "Charge Points Available" },
+      "charge_points_charging": { "name": "Charge Points In Use" },
+      "last_session_energy": { "name": "Last Session Energy" },
+      "last_session_duration": { "name": "Last Session Duration" },
+      "last_session_cost": { "name": "Last Session Cost" },
+      "last_session_location": { "name": "Last Session Location" },
+      "last_session_start": { "name": "Last Session Start" },
+      "stats_total_sessions": { "name": "Total Sessions" },
+      "stats_total_energy": { "name": "Total Energy Delivered" },
+      "stats_total_cost": { "name": "Total Revenue" }
+    }
+  }
+}

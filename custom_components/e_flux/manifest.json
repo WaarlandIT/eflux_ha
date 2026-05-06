@@ -1,0 +1,13 @@
+{
+  "domain": "e_flux",
+  "name": "E-Flux",
+  "version": "1.0.0",
+  "documentation": "https://dashboard.e-flux.io/docs/reference",
+  "issue_tracker": "https://github.com/yourusername/ha-e-flux/issues",
+  "codeowners": ["@yourusername"],
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "dependencies": [],
+  "after_dependencies": []
+}
